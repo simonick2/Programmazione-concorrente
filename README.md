@@ -10,3 +10,4 @@ Per eseguire Hello World uso: python3 es01b-hello-world/hello.py
 La sottocartella tmp contiene file temporanei e viene esclusa da Git.
 # Programmazione-concorrente
 # Programmazione-concorrente
+# Programmazione-concorrente
